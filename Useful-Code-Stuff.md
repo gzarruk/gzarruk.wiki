@@ -12,6 +12,6 @@ Navigate to the root folder of your project, where the `.venv` folder is.
 
 Remove the existing `.venv` and rebuild it with the new python version
 
-rm -rf .venv
-poetry env use $(pyenv which python)
-poetry install
+> rm -rf .venv
+> poetry env use $(pyenv which python)
+> poetry install
