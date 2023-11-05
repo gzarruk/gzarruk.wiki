@@ -3,14 +3,14 @@ Collection of code snippets or useful things that are not frequently done (and e
 ### Updating your python version in VS Code, with pyenv and poetry
 I do this every time when upgrading my projects to a new python version. And I used to always forget the steps. There's probably another way to do it clicking around in VS Code, but this is the method that has worked for me.
 
-This steps assumes that you already have a `.venv` folder in your project.  
+This process assumes that you already have poetry as your dependency manager, pyenv installed and a `.venv` folder in your project.  
 
-Navigate to the root folder of your project, where the `.venv` folder is.
+### Navigate to the root folder of your project, where the `.venv` folder is.
 
     pyenv update 
     pyenv install 3.11.2 # Install the version of python you want to use
 
-Remove the existing `.venv` and rebuild it with the new python version
+### Remove the existing `.venv` and rebuild it with the new python version
 
     rm -rf .venv
     poetry env use $(pyenv which python)
