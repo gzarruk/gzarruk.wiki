@@ -1,0 +1,1 @@
+Collection of code snippets or useful things that are not frequently done (and easily forgotten) but important to move you along in coding. help 
