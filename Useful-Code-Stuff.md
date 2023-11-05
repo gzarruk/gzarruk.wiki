@@ -5,7 +5,7 @@ I do this every time when upgrading my projects to a new python version. And I u
 
 This process assumes that you already have poetry as your dependency manager, pyenv installed and a `.venv` folder in your project root directory. 
 
-> TIP: To create virtual environments in your project directory using poetry, use:
+> TIP: To create virtual environments in your project directory with poetry, use:
 
     poetry config virtualenvs.in-project true
 
