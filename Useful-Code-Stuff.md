@@ -7,14 +7,11 @@ This steps assumes that you already have a `.venv` folder in your project.
 
 Navigate to the root folder of your project, where the `.venv` folder is.
 
-> pyenv update 
-
-> pyenv install 3.11.2 # Install the version of python you want to use
+    pyenv update 
+    pyenv install 3.11.2 # Install the version of python you want to use
 
 Remove the existing `.venv` and rebuild it with the new python version
 
-> rm -rf .venv
-
-> poetry env use $(pyenv which python)
-
-> poetry install
+    rm -rf .venv
+    poetry env use $(pyenv which python)
+    poetry install
